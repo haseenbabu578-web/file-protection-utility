@@ -1,0 +1,2 @@
+python file_protector.py encrypt sample.png sample.png.enc
+python file_protector.py decrypt sample.png.enc restored.png
